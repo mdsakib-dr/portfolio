@@ -4,10 +4,10 @@ import MotionProvider from "@/components/MotionProvider";
 import ScrollReveal from "@/components/ScrollReveal";
 
 export const metadata = {
-  title: `${profile.name} — AI Automation Engineer`,
+  title: `${profile.name} — Applied AI Engineer & RAG Researcher`,
   description: profile.tagline,
   openGraph: {
-    title: `${profile.name} — AI Automation Engineer`,
+    title: `${profile.name} — Applied AI Engineer & RAG Researcher`,
     description: profile.tagline,
     type: "website",
   },

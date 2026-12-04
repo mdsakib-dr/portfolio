@@ -96,7 +96,7 @@ export default function Work() {
     <section className="mx-auto max-w-content px-5 py-20">
       <SectionHead
         id="work"
-        index="01"
+        index="02"
         eyebrow="Selected work"
         title="Systems running in production."
         description="Live demos first. Every card links to something you can open, run, or read in full."

@@ -99,7 +99,7 @@ export default function Credentials() {
     <section className="mx-auto max-w-content px-5 py-20">
       <SectionHead
         id="credentials"
-        index="04"
+        index="05"
         eyebrow="Credentials"
         title="The certificate that started the path."
         description="Formal training earns its place when it changes what you can ship. This one did."

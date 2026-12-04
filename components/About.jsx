@@ -6,7 +6,7 @@ export default function About() {
     <section className="mx-auto max-w-content px-5 py-20">
       <SectionHead
         id="about"
-        index="05"
+        index="06"
         eyebrow="About"
         title="The engineer behind the work."
         description="A bias for systems that keep running after the demo."

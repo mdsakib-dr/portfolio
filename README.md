@@ -27,7 +27,7 @@ vercel
 ## Edit your content
 
 **Everything lives in one file: `lib/data.js`.**
-Change your tagline, about text, projects, skills, credentials, experience, and education there — no need to touch components.
+Change your tagline, about text, research interests, projects, skills, credentials, experience, and education there — no need to touch components.
 
 ## Certificates
 
