@@ -134,6 +134,28 @@ export default function CaseStudy({ study }) {
         </div>
       </section>
 
+      {/* Optional full-width lead figure, e.g. a system flow diagram */}
+      {study.heroFigure ? (
+        <section className="mx-auto max-w-content px-5 pb-4 pt-4">
+          <motion.figure {...rise} className="overflow-hidden card">
+            <div className="p-2 sm:p-3">
+              <img
+                src={study.heroFigure.src}
+                alt={study.heroFigure.alt}
+                width={study.heroFigure.width}
+                height={study.heroFigure.height}
+                className="img-outline h-auto w-full rounded-lg"
+              />
+            </div>
+            {study.heroFigure.caption ? (
+              <figcaption className="border-t border-line px-4 py-3 font-mono text-xs leading-relaxed text-muted">
+                {study.heroFigure.caption}
+              </figcaption>
+            ) : null}
+          </motion.figure>
+        </section>
+      ) : null}
+
       {/* Problem, with an optional role card beside it */}
       <section className="mx-auto max-w-content px-5 py-16">
         {study.myRole ? (
