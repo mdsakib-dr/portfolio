@@ -37,6 +37,8 @@ function Highlight({ item, index }) {
 }
 
 export default function CaseStudy({ study }) {
+  const figures = study.figures || (study.figure ? [study.figure] : []);
+
   return (
     <main id="main">
       <Nav />
@@ -95,6 +97,17 @@ export default function CaseStudy({ study }) {
             >
               Talk about this project
             </a>
+            {study.links?.map((link) => (
+              <a
+                key={link.href}
+                href={link.href}
+                target="_blank"
+                rel="noreferrer"
+                className="btn btn-ghost"
+              >
+                {link.label} <span aria-hidden="true">↗</span>
+              </a>
+            ))}
             <a
               href="/#work"
               className="btn btn-ghost"
@@ -159,7 +172,10 @@ export default function CaseStudy({ study }) {
       {/* What it does */}
       {study.highlights && (
         <section className="mx-auto max-w-content px-5 py-16">
-          <SectionHead eyebrow="What it does" title="An orchestration, safety, retrieval and data-integrity story." />
+          <SectionHead
+            eyebrow="What it does"
+            title={study.highlightsTitle || "An orchestration, safety, retrieval and data-integrity story."}
+          />
           <div className="grid gap-5 md:grid-cols-2">
             {study.highlights.map((item, i) => (
               <Highlight key={item.title} item={item} index={i} />
@@ -171,7 +187,10 @@ export default function CaseStudy({ study }) {
       {/* Architecture */}
       {study.architecture && (
         <section className="mx-auto max-w-content px-5 py-16">
-          <SectionHead eyebrow="Architecture" title="One governed pipeline, one non-bypassable gate." />
+          <SectionHead
+            eyebrow="Architecture"
+            title={study.architecture.title || "One governed pipeline, one non-bypassable gate."}
+          />
 
           <motion.ol {...rise} className="mb-6 flex flex-wrap items-center gap-x-2 gap-y-3">
             {study.pipeline.map((step, i) => (
@@ -295,7 +314,31 @@ export default function CaseStudy({ study }) {
               </motion.li>
             ))}
           </ul>
-          <p className="mt-4 font-mono text-xs text-muted">Bracketed placeholders are filled in from live telemetry.</p>
+          {(study.results || study.impact).some((line) => line.includes("[")) ? (
+            <p className="mt-4 font-mono text-xs text-muted">Bracketed placeholders are filled in from live telemetry.</p>
+          ) : null}
+          {figures.map((figure, i) => (
+            <motion.figure
+              key={figure.src}
+              {...rise}
+              transition={{ duration: 0.45, delay: i * 0.05 }}
+              className={`overflow-hidden card ${i === 0 ? "mt-8" : "mt-5"}`}
+            >
+              <div className="p-2 sm:p-3">
+                <img
+                  src={figure.src}
+                  alt={figure.alt}
+                  width={figure.width}
+                  height={figure.height}
+                  loading="lazy"
+                  className="img-outline h-auto w-full rounded-lg"
+                />
+              </div>
+              <figcaption className="border-t border-line px-4 py-3 font-mono text-xs leading-relaxed text-muted">
+                {figure.caption}
+              </figcaption>
+            </motion.figure>
+          ))}
         </section>
       )}
 
@@ -340,8 +383,8 @@ export default function CaseStudy({ study }) {
         <div className="relative z-10 mx-auto max-w-content px-5 py-24">
           <SectionHead eyebrow="Next" title="Want the full walkthrough?" />
           <motion.p {...rise} className="max-w-xl body-copy">
-            I can walk through the orchestration layer, the MCP approval bridge, or the
-            anti-duplication design in detail. The fastest way to reach me is email.
+            {study.ctaNote ||
+              "I can walk through the orchestration layer, the MCP approval bridge, or the anti-duplication design in detail. The fastest way to reach me is email."}
           </motion.p>
           <div className="mt-8 flex flex-wrap gap-3">
             <a href={`mailto:${profile.email}`} className="btn btn-primary">
