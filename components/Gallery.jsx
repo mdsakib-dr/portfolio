@@ -162,7 +162,7 @@ export default function Gallery() {
     <section className="mx-auto max-w-content px-5 py-20">
       <SectionHead
         id="gallery"
-        index="03"
+        index="02"
         eyebrow="Automation gallery"
         title="Workflows, end to end."
         description="Real n8n builds — the joins, retries, dedup and delivery, not a diagram of them."

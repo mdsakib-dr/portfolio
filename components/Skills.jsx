@@ -9,7 +9,7 @@ export default function Skills() {
       <div className="mx-auto max-w-content px-5 py-20">
         <SectionHead
           id="skills"
-          index="04"
+          index="03"
           eyebrow="Stack"
           title="The tools behind the systems."
           description="Grouped by how I actually use them, from agent orchestration down to the database."

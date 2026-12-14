@@ -1,7 +1,6 @@
 import CursorTrail from "@/components/CursorTrail";
 import Nav from "@/components/Nav";
 import Hero from "@/components/Hero";
-import Research from "@/components/Research";
 import Work from "@/components/Work";
 import Gallery from "@/components/Gallery";
 import Skills from "@/components/Skills";
@@ -14,7 +13,6 @@ export default function Page() {
     <main id="main">
       <Nav />
       <Hero />
-      <Research />
       <Work />
       <Gallery />
       <Skills />

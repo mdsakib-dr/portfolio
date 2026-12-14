@@ -1,4 +1,4 @@
-import { profile, research, stats } from "@/lib/data";
+import { profile, stats } from "@/lib/data";
 import { getBrandIcon } from "@/lib/icons";
 import BrandIcon from "./BrandIcon";
 import HeroPortrait from "./HeroPortrait";
@@ -37,22 +37,8 @@ export default function Hero() {
             </p>
 
             <div
-              className="hero-in mt-5 flex flex-wrap items-center gap-2"
-              style={{ animationDelay: "120ms" }}
-            >
-              <span className="eyebrow" style={{ color: "var(--accent)" }}>
-                Research
-              </span>
-              {research.focus.map((item) => (
-                <span key={item} className="chip">
-                  {item}
-                </span>
-              ))}
-            </div>
-
-            <div
               className="hero-in mt-8 flex flex-wrap items-center gap-2.5"
-              style={{ animationDelay: "160ms" }}
+              style={{ animationDelay: "140ms" }}
             >
               <a href="#work" className="btn btn-primary">
                 See the work
@@ -78,7 +64,7 @@ export default function Hero() {
 
             <div
               className="hero-meta hero-in"
-              style={{ animationDelay: "200ms" }}
+              style={{ animationDelay: "180ms" }}
             >
               <span>{profile.location}</span>
               <span aria-hidden="true" style={{ opacity: 0.4 }}>
@@ -116,7 +102,7 @@ export default function Hero() {
           </div>
         </div>
 
-        <div className="stat-strip hero-in" style={{ animationDelay: "240ms" }}>
+        <div className="stat-strip hero-in" style={{ animationDelay: "220ms" }}>
           {stats.map((s, i) => (
             <div key={s.label} className="stat">
               {s.brands ? (

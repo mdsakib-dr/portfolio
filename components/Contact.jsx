@@ -26,16 +26,16 @@ export default function Contact() {
         <div className="grid gap-12 lg:grid-cols-[1.2fr_0.8fr] lg:items-end">
           <div id="contact" className="scroll-mt-24" data-reveal>
             <div className="flex items-center gap-3">
-              <span className="section-index">07</span>
+              <span className="section-index">06</span>
               <p className="eyebrow">Contact</p>
             </div>
             <h2 className="contact-title mt-5">
               Let&rsquo;s build something <em>reliable</em>.
             </h2>
             <p className="body-copy measure mt-6">
-              Open to research collaborations, graduate study, and remote AI/automation
-              roles — RAG systems, AI agents, MCP servers, and workflow automation.
-              The fastest way to reach me is email.
+              Open to remote AI and automation roles, and to freelance builds — RAG
+              systems, AI agents, MCP servers, and workflow automation. The fastest
+              way to reach me is email.
             </p>
             <span className="status-pill mt-6">
               <span className="status-dot" aria-hidden="true" />
